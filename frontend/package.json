@@ -1,0 +1,12 @@
+{
+  "name": "promocoes-frontend",
+  "version": "1.0.0",
+  "description": "Frontend web (Node.js) do sistema de promocoes - consome REST + SSE do MS Gateway.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

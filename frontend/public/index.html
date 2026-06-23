@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Promoções</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="/config.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Promoções</h1>
+    <span id="status-sse" class="status off">SSE desconectado</span>
+  </header>
+
+  <nav>
+    <button class="aba ativa" data-alvo="painel-consumidor">Consumidor</button>
+    <button class="aba" data-alvo="painel-loja">Loja</button>
+  </nav>
+
+  <!-- ============ CONSUMIDOR ============ -->
+  <section id="painel-consumidor" class="painel">
+    <div class="principal">
+      <div class="topo-lista">
+        <h2>Promoções</h2>
+        <button id="btn-atualizar">Atualizar</button>
+      </div>
+      <div id="lista-promocoes" class="lista">
+        <p class="vazio">Nenhuma promoção ainda.</p>
+      </div>
+    </div>
+
+    <aside>
+      <div class="caixa">
+        <h3>Categorias seguidas</h3>
+        <div class="linha">
+          <input id="input-categoria" type="text" placeholder="ex: eletrônico" />
+          <button id="btn-seguir">Seguir</button>
+        </div>
+        <div id="chips-interesses"></div>
+      </div>
+
+      <div class="caixa">
+        <h3>Notificações</h3>
+        <div id="feed-sse" class="feed">
+          <p class="vazio">Aguardando eventos...</p>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- ============ LOJA ============ -->
+  <section id="painel-loja" class="painel oculto">
+    <div class="caixa formulario">
+      <h2>Cadastrar promoção</h2>
+
+      <label>Título</label>
+      <input id="loja-titulo" type="text" />
+
+      <label>Descrição</label>
+      <textarea id="loja-descricao" rows="2"></textarea>
+
+      <label>Categoria</label>
+      <input id="loja-categoria" type="text" />
+
+      <label>Preço (R$)</label>
+      <input id="loja-preco" type="text" />
+
+      <label>E-mail da loja</label>
+      <input id="loja-email" type="email" />
+
+      <button id="btn-cadastrar" class="destaque">Publicar promoção</button>
+      <p id="loja-feedback"></p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
